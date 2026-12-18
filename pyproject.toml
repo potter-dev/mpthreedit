@@ -7,6 +7,7 @@ name = "mpthreedit"
 dynamic = ["version"]
 description = "Edit the album cover, artist or album of every MP3 in a folder."
 readme = "README.md"
+license = { text = "MIT" }
 requires-python = ">=3.8"
 dependencies = ["mutagen>=1.47"]
 

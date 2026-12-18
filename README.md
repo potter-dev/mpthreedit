@@ -63,3 +63,7 @@ mpthreedit ~/Music/Album --artist "Artist" --album "Album" --recursive --yes
 - **Artist:** sets the Artist tag. If a file also has an Album Artist tag, it is updated too, so players don't split the album.
 - **Album:** sets the Album tag.
 - All other tags are left untouched. Tags are written as ID3v2.3 for the widest player compatibility.
+
+## License
+
+[MIT](LICENSE)
