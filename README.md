@@ -12,6 +12,17 @@ cd mpthreedit
 
 This creates a private virtualenv in the project and links the `mpthreedit` command into `~/.local/bin`. Requires Python 3.8+.
 
+## Uninstall
+
+From the project folder:
+
+```sh
+rm ~/.local/bin/mpthreedit
+rm -rf .venv
+```
+
+Then delete the project folder if you no longer need it.
+
 ## Usage
 
 ### Interactive
